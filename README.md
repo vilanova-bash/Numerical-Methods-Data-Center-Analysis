@@ -1,5 +1,16 @@
 # Projeto 2GQ: Consumo de Energia de um Data Center
 
+## Minha participação
+
+Projeto do 2º GQ de Métodos Numéricos (UNICAP, 2026), desenvolvido em equipe de seis pessoas (Grupo Eta), sobre a análise do consumo de energia de um data center.
+
+- Desenvolvi o `main.py`, script que integra as quatro análises do projeto (regra do trapézio, cálculo de custo, comparação entre períodos de 12 h e economia com redução de 10%).
+- Escrevi a introdução, a metodologia e as conclusões do notebook.
+- Fui responsável pelo README, pela organização do repositório e pela correção de erros de integração entre as partes da equipe.
+- Apresentei a integração dos resultados e as conclusões na apresentação final do projeto.
+
+---
+
 **Problema 4 - Grupo Eta**
 
 A potência elétrica de um data center foi medida a cada 2 horas ao longo de 24 horas (13 medições, de 0 h a 24 h). A energia é cobrada por faixa de horário, com uma tarifa diferente para cada um dos 12 intervalos de 2 horas.
